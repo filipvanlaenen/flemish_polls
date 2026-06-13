@@ -10,7 +10,8 @@ Last result: **13.8%** (General Election of 9 June 2024)
 
 | Period     | Polling firm/Commissioner(s) | Median | 80% Confidence Interval | 90% Confidence Interval | 95% Confidence Interval | 99% Confidence Interval |
 |:----------:|:----------------:|:-----------:|:-----------------------:|:-----------------------:|:-----------------------:|:-----------------------:|
-| N/A | [Poll Average](average.html) | 12.4% | 11.3–13.8% | 11.0–14.3% | 10.8–14.7% | 10.3–15.4% |
+| N/A | [Poll Average](average.html) | 12.5% | 11.3–13.9% | 11.1–14.3% | 10.8–14.7% | 10.3–15.5% |
+| [1–9 June 2026](2026-06-09-Ipsos.html) | Ipsos <br> Het Laatste Nieuws, Le Soir, RTL TVi and VTM | 12.9% | 11.6–14.3% | 11.2–14.8% | 10.9–15.1% | 10.4–15.8% |
 | [9 March–5 April 2026](2026-04-05-BpactandUniversiteitAntwerpenULB.html) | Bpact and Universiteit Antwerpen & ULB <br> De Standaard, RTBF and VRT | 12.1% | 11.2–13.1% | 11.0–13.4% | 10.7–13.6% | 10.3–14.1% |
 | [2–9 March 2026](2026-03-09-Ipsos.html) | Ipsos <br> Het Laatste Nieuws, Le Soir, RTL TVi and VTM | 12.8% | 11.5–14.2% | 11.2–14.6% | 10.9–15.0% | 10.3–15.7% |
 | [1–9 December 2025](2025-12-09-Ipsos.html) | Ipsos <br> Het Laatste Nieuws, Le Soir, RTL TVi and VTM | 11.4% | 10.2–12.8% | 9.9–13.2% | 9.6–13.5% | 9.0–14.2% |
@@ -28,13 +29,13 @@ The following table shows the probability mass function per percentage block of 
 | Voting Intentions | Probability | Accumulated | Special Marks |
 |:-----------------:|:-----------:|:-----------:|:-------------:|
 | 8.5–9.5% | 0% | 100% |  |
-| 9.5–10.5% | 1.1% | 100% |  |
-| 10.5–11.5% | 15% | 98.8% |  |
-| 11.5–12.5% | 39% | 84% | Median |
-| 12.5–13.5% | 31% | 45% |  |
-| 13.5–14.5% | 11% | 14% | Last Result |
-| 14.5–15.5% | 3% | 3% |  |
-| 15.5–16.5% | 0.4% | 0.4% |  |
+| 9.5–10.5% | 1.0% | 100% |  |
+| 10.5–11.5% | 14% | 99.0% |  |
+| 11.5–12.5% | 38% | 85% | Median |
+| 12.5–13.5% | 31% | 47% |  |
+| 13.5–14.5% | 12% | 16% | Last Result |
+| 14.5–15.5% | 3% | 4% |  |
+| 15.5–16.5% | 0.4% | 0.5% |  |
 | 16.5–17.5% | 0% | 0% |  |
 
 
@@ -46,7 +47,8 @@ Last result: **18** seats (General Election of 9 June 2024)
 
 | Period     | Polling firm/Commissioner(s) | Median | 80% Confidence Interval | 90% Confidence Interval | 95% Confidence Interval | 99% Confidence Interval |
 |:----------:|:----------------:|:------:|:-----------------------:|:-----------------------:|:-----------------------:|:-----------------------:|
-| N/A | [Poll Average](average.html) | 16 | 14–17 | 13–18 | 12–18 | 11–19 |
+| N/A | [Poll Average](average.html) | 16 | 14–17 | 12–18 | 12–18 | 11–20 |
+| [1–9 June 2026](2026-06-09-Ipsos.html) | Ipsos <br> Het Laatste Nieuws, Le Soir, RTL TVi and VTM | 17 | 14–18 | 12–18 | 12–19 | 11–20 |
 | [9 March–5 April 2026](2026-04-05-BpactandUniversiteitAntwerpenULB.html) | Bpact and Universiteit Antwerpen & ULB <br> De Standaard, RTBF and VRT | 15 | 13–17 | 12–17 | 12–17 | 11–18 |
 | [2–9 March 2026](2026-03-09-Ipsos.html) | Ipsos <br> Het Laatste Nieuws, Le Soir, RTL TVi and VTM | 16 | 14–18 | 13–18 | 12–18 | 11–20 |
 | [1–9 December 2025](2025-12-09-Ipsos.html) | Ipsos <br> Het Laatste Nieuws, Le Soir, RTL TVi and VTM | 13 | 11–16 | 11–17 | 11–17 | 10–18 |
@@ -67,15 +69,15 @@ The following table shows the probability mass function per seat for the [poll a
 |:---------------:|:-----------:|:-----------:|:-------------:|
 | 11 | 2% | 100% |  |
 | 12 | 3% | 98% |  |
-| 13 | 5% | 95% |  |
-| 14 | 11% | 90% |  |
-| 15 | 19% | 79% |  |
-| 16 | 18% | 60% | Median |
-| 17 | 34% | 42% |  |
-| 18 | 6% | 7% | Last Result |
-| 19 | 0.9% | 1.2% |  |
-| 20 | 0.2% | 0.3% |  |
-| 21 | 0% | 0.1% |  |
+| 13 | 4% | 95% |  |
+| 14 | 12% | 91% |  |
+| 15 | 19% | 78% |  |
+| 16 | 15% | 59% | Median |
+| 17 | 36% | 44% |  |
+| 18 | 6% | 9% | Last Result |
+| 19 | 2% | 2% |  |
+| 20 | 0.5% | 0.7% |  |
+| 21 | 0.1% | 0.2% |  |
 | 22 | 0% | 0% |  |
 
 
