@@ -8,7 +8,37 @@
     <title>All Registered Polls for the Flemish Parliament</title>
     <link>https://filipvanlaenen.github.io/flemish_polls</link>
     <description>All Registered Polls for the Flemish Parliament</description>
-    <pubDate>Fri, 29 May 2026 17:48:13 +0200</pubDate>
+    <pubDate>Sat, 13 Jun 2026 15:45:59 +0200</pubDate>
+    <item>
+      <title>Opinion Poll by Ipsos for Het Laatste Nieuws, Le Soir, RTL TVi and VTM, 1–9 June 2026 – Seat Projections for the Parties</title>
+      <link>https://filipvanlaenen.github.io/flemish_polls/2026-06-09-Ipsos.html#seats</link>
+      <description>&lt;ul&gt;&lt;li&gt;Vlaams Belang: 31–39 seats&lt;/li&gt;&lt;li&gt;Groen: 5–11 seats&lt;/li&gt;&lt;li&gt;Vooruit: 12–19 seats&lt;/li&gt;&lt;li&gt;Anders: 3–11 seats&lt;/li&gt;&lt;li&gt;Partij van de Arbeid van België: 10–15 seats&lt;/li&gt;&lt;li&gt;Christen-Democratisch en Vlaams: 12–18 seats&lt;/li&gt;&lt;li&gt;Team Fouad Ahidar: 0–2 seats&lt;/li&gt;&lt;li&gt;Nieuw-Vlaamse Alliantie: 25–34 seats&lt;/li&gt;&lt;/ul&gt;</description>
+      <enclosure url="https://filipvanlaenen.github.io/flemish_polls/2026-06-09-Ipsos-seats.png"
+        length="245285"
+        type="image/png"/>
+      <pubDate>Sat, 13 Jun 2026 15:45:59 +0200</pubDate>
+      <dc:date>2026-06-13T15:45:59.817477+02:00</dc:date>
+    </item>
+    <item>
+      <title>Opinion Poll by Ipsos for Het Laatste Nieuws, Le Soir, RTL TVi and VTM, 1–9 June 2026 – Seat Projections for a Selection of Coalitions</title>
+      <link>https://filipvanlaenen.github.io/flemish_polls/2026-06-09-Ipsos.html#coalitions</link>
+      <description>TBD</description>
+      <enclosure url="https://filipvanlaenen.github.io/flemish_polls/2026-06-09-Ipsos-coalitions-seats.png"
+        length="580928"
+        type="image/png"/>
+      <pubDate>Sat, 13 Jun 2026 15:45:59 +0200</pubDate>
+      <dc:date>2026-06-13T15:45:59.817477+02:00</dc:date>
+    </item>
+    <item>
+      <title>Opinion Poll by Ipsos for Het Laatste Nieuws, Le Soir, RTL TVi and VTM, 1–9 June 2026 – Voting Intentions</title>
+      <link>https://filipvanlaenen.github.io/flemish_polls/2026-06-09-Ipsos.html</link>
+      <description>&lt;ul&gt;&lt;li&gt;Vlaams Belang: 23.9–29.4%&lt;/li&gt;&lt;li&gt;Groen: 5.6–8.7%&lt;/li&gt;&lt;li&gt;Vooruit: 10.9–15.1%&lt;/li&gt;&lt;li&gt;Anders: 5.5–8.6%&lt;/li&gt;&lt;li&gt;Partij van de Arbeid van België: 8.4–12.1%&lt;/li&gt;&lt;li&gt;Christen-Democratisch en Vlaams: 10.7–14.8%&lt;/li&gt;&lt;li&gt;Team Fouad Ahidar: 0.0–0.6%&lt;/li&gt;&lt;li&gt;Nieuw-Vlaamse Alliantie: 19.8–25.0%&lt;/li&gt;&lt;/ul&gt;</description>
+      <enclosure url="https://filipvanlaenen.github.io/flemish_polls/2026-06-09-Ipsos.png"
+        length="257181"
+        type="image/png"/>
+      <pubDate>Sat, 13 Jun 2026 15:45:59 +0200</pubDate>
+      <dc:date>2026-06-13T15:45:59.817477+02:00</dc:date>
+    </item>
     <item>
       <title>Opinion Poll by Bpact and Universiteit Antwerpen &amp; ULB for De Standaard, RTBF and VRT, 9 March–5 April 2026 – Seat Projections for the Parties</title>
       <link>https://filipvanlaenen.github.io/flemish_polls/2026-04-05-BpactandUniversiteitAntwerpenULB.html#seats</link>
@@ -99,6 +129,6 @@
       <pubDate>Tue, 20 Jan 2026 21:51:13 +0100</pubDate>
       <dc:date>2026-01-20T21:51:13.224119+01:00</dc:date>
     </item>
-    <dc:date>2026-05-29T17:48:13.13629+02:00</dc:date>
+    <dc:date>2026-06-13T15:45:59.817477+02:00</dc:date>
   </channel>
 </rss>
