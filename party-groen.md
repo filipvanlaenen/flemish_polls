@@ -47,8 +47,8 @@ Last result: **9** seats (General Election of 9 June 2024)
 
 | Period     | Polling firm/Commissioner(s) | Median | 80% Confidence Interval | 90% Confidence Interval | 95% Confidence Interval | 99% Confidence Interval |
 |:----------:|:----------------:|:------:|:-----------------------:|:-----------------------:|:-----------------------:|:-----------------------:|
-| N/A | [Poll Average](average.html) | 7 | 5–9 | 4–9 | 3–10 | 1–11 |
-| [8–15 September 2026](2026-09-15-Ipsos.html) | Ipsos <br> Het Laatste Nieuws, Le Soir, RTL TVi and VTM | 7 | 5–9 | 4–9 | 3–10 | 1–11 |
+| N/A | [Poll Average](average.html) | 7 | 5–9 | 5–9 | 4–10 | 2–11 |
+| [8–15 September 2026](2026-09-15-Ipsos.html) | Ipsos <br> Het Laatste Nieuws, Le Soir, RTL TVi and VTM | 7 | 5–9 | 5–9 | 4–10 | 2–11 |
 | [1–9 June 2026](2026-06-09-Ipsos.html) | Ipsos <br> Het Laatste Nieuws, Le Soir, RTL TVi and VTM | 9 | 6–11 | 5–11 | 5–11 | 4–12 |
 | [9 March–5 April 2026](2026-04-05-BpactandUniversiteitAntwerpenULB.html) | Bpact and Universiteit Antwerpen & ULB <br> De Standaard, RTBF and VRT | 8 | 7–9 | 6–10 | 6–11 | 5–11 |
 | [2–9 March 2026](2026-03-09-Ipsos.html) | Ipsos <br> Het Laatste Nieuws, Le Soir, RTL TVi and VTM | 9 | 8–12 | 7–12 | 7–13 | 5–13 |
@@ -68,18 +68,17 @@ The following table shows the probability mass function per seat for the [poll a
 
 | Number of Seats | Probability | Accumulated | Special Marks |
 |:---------------:|:-----------:|:-----------:|:-------------:|
-| 1 | 0.5% | 100% |  |
-| 2 | 1.0% | 99.5% |  |
-| 3 | 2% | 98% |  |
-| 4 | 2% | 96% |  |
-| 5 | 18% | 94% |  |
-| 6 | 19% | 76% |  |
-| 7 | 24% | 57% | Median |
-| 8 | 14% | 33% |  |
-| 9 | 15% | 19% | Last Result |
-| 10 | 3% | 4% |  |
-| 11 | 1.0% | 1.2% |  |
-| 12 | 0.2% | 0.2% |  |
-| 13 | 0% | 0% |  |
+| 1 | 0.3% | 100% |  |
+| 2 | 0.4% | 99.7% |  |
+| 3 | 1.0% | 99.3% |  |
+| 4 | 2% | 98% |  |
+| 5 | 20% | 97% |  |
+| 6 | 15% | 77% |  |
+| 7 | 24% | 62% | Median |
+| 8 | 19% | 38% |  |
+| 9 | 16% | 19% | Last Result |
+| 10 | 2% | 3% |  |
+| 11 | 0.8% | 0.8% |  |
+| 12 | 0% | 0% |  |
 
 

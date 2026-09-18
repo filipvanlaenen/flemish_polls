@@ -48,8 +48,8 @@ Last result: **9** seats (General Election of 9 June 2024)
 
 | Period     | Polling firm/Commissioner(s) | Median | 80% Confidence Interval | 90% Confidence Interval | 95% Confidence Interval | 99% Confidence Interval |
 |:----------:|:----------------:|:------:|:-----------------------:|:-----------------------:|:-----------------------:|:-----------------------:|
-| N/A | [Poll Average](average.html) | 12 | 10–14 | 10–14 | 10–15 | 7–17 |
-| [8–15 September 2026](2026-09-15-Ipsos.html) | Ipsos <br> Het Laatste Nieuws, Le Soir, RTL TVi and VTM | 12 | 10–14 | 10–14 | 10–15 | 7–17 |
+| N/A | [Poll Average](average.html) | 12 | 10–14 | 10–14 | 10–15 | 7–16 |
+| [8–15 September 2026](2026-09-15-Ipsos.html) | Ipsos <br> Het Laatste Nieuws, Le Soir, RTL TVi and VTM | 12 | 10–14 | 10–14 | 10–15 | 7–16 |
 | [1–9 June 2026](2026-06-09-Ipsos.html) | Ipsos <br> Het Laatste Nieuws, Le Soir, RTL TVi and VTM | 12 | 10–14 | 10–14 | 10–15 | 7–17 |
 | [9 March–5 April 2026](2026-04-05-BpactandUniversiteitAntwerpenULB.html) | Bpact and Universiteit Antwerpen & ULB <br> De Standaard, RTBF and VRT | 14 | 12–15 | 12–15 | 12–16 | 11–17 |
 | [2–9 March 2026](2026-03-09-Ipsos.html) | Ipsos <br> Het Laatste Nieuws, Le Soir, RTL TVi and VTM | 11 | 10–14 | 10–14 | 8–14 | 7–16 |
@@ -70,16 +70,16 @@ The following table shows the probability mass function per seat for the [poll a
 | Number of Seats | Probability | Accumulated | Special Marks |
 |:---------------:|:-----------:|:-----------:|:-------------:|
 | 7 | 0.7% | 100% |  |
-| 8 | 0.4% | 99.2% |  |
-| 9 | 0.9% | 98.8% | Last Result |
-| 10 | 16% | 98% |  |
-| 11 | 28% | 82% |  |
-| 12 | 18% | 54% | Median |
-| 13 | 10% | 36% |  |
-| 14 | 21% | 26% |  |
-| 15 | 3% | 4% |  |
-| 16 | 0.7% | 1.2% |  |
-| 17 | 0.6% | 0.6% |  |
+| 8 | 0.5% | 99.3% |  |
+| 9 | 0.5% | 98.8% | Last Result |
+| 10 | 26% | 98% |  |
+| 11 | 17% | 73% |  |
+| 12 | 14% | 56% | Median |
+| 13 | 16% | 42% |  |
+| 14 | 23% | 27% |  |
+| 15 | 2% | 4% |  |
+| 16 | 0.7% | 1.1% |  |
+| 17 | 0.4% | 0.4% |  |
 | 18 | 0% | 0% |  |
 
 

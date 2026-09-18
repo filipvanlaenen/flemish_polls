@@ -51,8 +51,8 @@ Last result: **31** seats (General Election of 9 June 2024)
 
 | Period     | Polling firm/Commissioner(s) | Median | 80% Confidence Interval | 90% Confidence Interval | 95% Confidence Interval | 99% Confidence Interval |
 |:----------:|:----------------:|:------:|:-----------------------:|:-----------------------:|:-----------------------:|:-----------------------:|
-| N/A | [Poll Average](average.html) | 30 | 28–33 | 27–34 | 26–35 | 25–36 |
-| [8–15 September 2026](2026-09-15-Ipsos.html) | Ipsos <br> Het Laatste Nieuws, Le Soir, RTL TVi and VTM | 30 | 28–33 | 27–34 | 26–35 | 25–36 |
+| N/A | [Poll Average](average.html) | 30 | 28–32 | 27–32 | 27–34 | 25–36 |
+| [8–15 September 2026](2026-09-15-Ipsos.html) | Ipsos <br> Het Laatste Nieuws, Le Soir, RTL TVi and VTM | 30 | 28–32 | 27–32 | 27–34 | 25–36 |
 | [1–9 June 2026](2026-06-09-Ipsos.html) | Ipsos <br> Het Laatste Nieuws, Le Soir, RTL TVi and VTM | 30 | 27–32 | 26–33 | 25–34 | 24–35 |
 | [9 March–5 April 2026](2026-04-05-BpactandUniversiteitAntwerpenULB.html) | Bpact and Universiteit Antwerpen & ULB <br> De Standaard, RTBF and VRT | 38 | 36–39 | 35–40 | 35–41 | 34–42 |
 | [2–9 March 2026](2026-03-09-Ipsos.html) | Ipsos <br> Het Laatste Nieuws, Le Soir, RTL TVi and VTM | 34 | 31–36 | 31–37 | 30–38 | 29–39 |
@@ -72,19 +72,19 @@ The following table shows the probability mass function per seat for the [poll a
 
 | Number of Seats | Probability | Accumulated | Special Marks |
 |:---------------:|:-----------:|:-----------:|:-------------:|
-| 24 | 0.2% | 100% |  |
-| 25 | 1.1% | 99.7% |  |
-| 26 | 2% | 98.7% |  |
-| 27 | 3% | 96% |  |
-| 28 | 6% | 94% |  |
-| 29 | 13% | 88% |  |
-| 30 | 26% | 74% | Median |
-| 31 | 26% | 49% | Last Result |
-| 32 | 11% | 23% |  |
-| 33 | 6% | 12% |  |
-| 34 | 3% | 6% |  |
-| 35 | 2% | 3% |  |
-| 36 | 0.6% | 0.7% |  |
+| 24 | 0.1% | 100% |  |
+| 25 | 0.4% | 99.9% |  |
+| 26 | 2% | 99.5% |  |
+| 27 | 3% | 98% |  |
+| 28 | 7% | 94% |  |
+| 29 | 21% | 87% |  |
+| 30 | 31% | 66% | Median |
+| 31 | 21% | 35% | Last Result |
+| 32 | 10% | 14% |  |
+| 33 | 2% | 5% |  |
+| 34 | 1.2% | 3% |  |
+| 35 | 0.7% | 1.3% |  |
+| 36 | 0.5% | 0.6% |  |
 | 37 | 0.1% | 0.1% |  |
 | 38 | 0% | 0% |  |
 
