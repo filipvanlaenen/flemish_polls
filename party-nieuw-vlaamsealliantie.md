@@ -10,7 +10,8 @@ Last result: **23.9%** (General Election of 9 June 2024)
 
 | Period     | Polling firm/Commissioner(s) | Median | 80% Confidence Interval | 90% Confidence Interval | 95% Confidence Interval | 99% Confidence Interval |
 |:----------:|:----------------:|:-----------:|:-----------------------:|:-----------------------:|:-----------------------:|:-----------------------:|
-| N/A | [Poll Average](average.html) | 25.7% | 21.2–29.1% | 20.7–29.5% | 20.2–29.9% | 19.4–30.6% |
+| N/A | [Poll Average](average.html) | 23.0% | 21.4–24.8% | 20.9–25.3% | 20.5–25.7% | 19.7–26.6% |
+| [8–15 September 2026](2026-09-15-Ipsos.html) | Ipsos <br> Het Laatste Nieuws, Le Soir, RTL TVi and VTM | 23.0% | 21.4–24.8% | 20.9–25.3% | 20.5–25.7% | 19.7–26.6% |
 | [1–9 June 2026](2026-06-09-Ipsos.html) | Ipsos <br> Het Laatste Nieuws, Le Soir, RTL TVi and VTM | 22.3% | 20.7–24.0% | 20.2–24.5% | 19.8–25.0% | 19.1–25.8% |
 | [9 March–5 April 2026](2026-04-05-BpactandUniversiteitAntwerpenULB.html) | Bpact and Universiteit Antwerpen & ULB <br> De Standaard, RTBF and VRT | 28.2% | 26.9–29.5% | 26.5–29.9% | 26.2–30.2% | 25.6–30.9% |
 | [2–9 March 2026](2026-03-09-Ipsos.html) | Ipsos <br> Het Laatste Nieuws, Le Soir, RTL TVi and VTM | 25.5% | 23.8–27.3% | 23.3–27.8% | 22.9–28.3% | 22.1–29.2% |
@@ -28,22 +29,18 @@ The following table shows the probability mass function per percentage block of 
 
 | Voting Intentions | Probability | Accumulated | Special Marks |
 |:-----------------:|:-----------:|:-----------:|:-------------:|
-| 16.5–17.5% | 0% | 100% |  |
-| 17.5–18.5% | 0.1% | 100% |  |
-| 18.5–19.5% | 0.7% | 99.9% |  |
-| 19.5–20.5% | 3% | 99.2% |  |
-| 20.5–21.5% | 10% | 96% |  |
-| 21.5–22.5% | 15% | 86% |  |
-| 22.5–23.5% | 12% | 71% |  |
-| 23.5–24.5% | 6% | 59% | Last Result |
-| 24.5–25.5% | 2% | 52% |  |
-| 25.5–26.5% | 3% | 50% | Median |
-| 26.5–27.5% | 11% | 48% |  |
-| 27.5–28.5% | 19% | 37% |  |
-| 28.5–29.5% | 14% | 18% |  |
-| 29.5–30.5% | 4% | 5% |  |
-| 30.5–31.5% | 0.6% | 0.6% |  |
-| 31.5–32.5% | 0% | 0% |  |
+| 17.5–18.5% | 0% | 100% |  |
+| 18.5–19.5% | 0.3% | 100% |  |
+| 19.5–20.5% | 2% | 99.7% |  |
+| 20.5–21.5% | 10% | 97% |  |
+| 21.5–22.5% | 23% | 87% |  |
+| 22.5–23.5% | 29% | 64% | Median |
+| 23.5–24.5% | 22% | 35% | Last Result |
+| 24.5–25.5% | 10% | 13% |  |
+| 25.5–26.5% | 3% | 3% |  |
+| 26.5–27.5% | 0.5% | 0.5% |  |
+| 27.5–28.5% | 0.1% | 0.1% |  |
+| 28.5–29.5% | 0% | 0% |  |
 
 
 ## Seats
@@ -54,7 +51,8 @@ Last result: **31** seats (General Election of 9 June 2024)
 
 | Period     | Polling firm/Commissioner(s) | Median | 80% Confidence Interval | 90% Confidence Interval | 95% Confidence Interval | 99% Confidence Interval |
 |:----------:|:----------------:|:------:|:-----------------------:|:-----------------------:|:-----------------------:|:-----------------------:|
-| N/A | [Poll Average](average.html) | 35 | 28–39 | 27–39 | 26–40 | 24–42 |
+| N/A | [Poll Average](average.html) | 30 | 28–33 | 27–34 | 26–35 | 25–36 |
+| [8–15 September 2026](2026-09-15-Ipsos.html) | Ipsos <br> Het Laatste Nieuws, Le Soir, RTL TVi and VTM | 30 | 28–33 | 27–34 | 26–35 | 25–36 |
 | [1–9 June 2026](2026-06-09-Ipsos.html) | Ipsos <br> Het Laatste Nieuws, Le Soir, RTL TVi and VTM | 30 | 27–32 | 26–33 | 25–34 | 24–35 |
 | [9 March–5 April 2026](2026-04-05-BpactandUniversiteitAntwerpenULB.html) | Bpact and Universiteit Antwerpen & ULB <br> De Standaard, RTBF and VRT | 38 | 36–39 | 35–40 | 35–41 | 34–42 |
 | [2–9 March 2026](2026-03-09-Ipsos.html) | Ipsos <br> Het Laatste Nieuws, Le Soir, RTL TVi and VTM | 34 | 31–36 | 31–37 | 30–38 | 29–39 |
@@ -74,26 +72,20 @@ The following table shows the probability mass function per seat for the [poll a
 
 | Number of Seats | Probability | Accumulated | Special Marks |
 |:---------------:|:-----------:|:-----------:|:-------------:|
-| 24 | 1.0% | 100% |  |
-| 25 | 1.5% | 99.0% |  |
-| 26 | 2% | 98% |  |
+| 24 | 0.2% | 100% |  |
+| 25 | 1.1% | 99.7% |  |
+| 26 | 2% | 98.7% |  |
 | 27 | 3% | 96% |  |
-| 28 | 4% | 93% |  |
-| 29 | 11% | 89% |  |
-| 30 | 10% | 78% |  |
-| 31 | 10% | 68% | Last Result |
-| 32 | 5% | 58% |  |
-| 33 | 2% | 53% |  |
-| 34 | 1.2% | 51% |  |
-| 35 | 3% | 50% | Median |
-| 36 | 8% | 47% |  |
-| 37 | 8% | 39% |  |
-| 38 | 11% | 31% |  |
-| 39 | 15% | 20% |  |
-| 40 | 3% | 5% |  |
-| 41 | 1.0% | 1.5% |  |
-| 42 | 0.4% | 0.5% |  |
-| 43 | 0.1% | 0.1% |  |
-| 44 | 0% | 0% |  |
+| 28 | 6% | 94% |  |
+| 29 | 13% | 88% |  |
+| 30 | 26% | 74% | Median |
+| 31 | 26% | 49% | Last Result |
+| 32 | 11% | 23% |  |
+| 33 | 6% | 12% |  |
+| 34 | 3% | 6% |  |
+| 35 | 2% | 3% |  |
+| 36 | 0.6% | 0.7% |  |
+| 37 | 0.1% | 0.1% |  |
+| 38 | 0% | 0% |  |
 
 
