@@ -8,7 +8,37 @@
     <title>All Registered Polls for the Flemish Parliament</title>
     <link>https://filipvanlaenen.github.io/flemish_polls</link>
     <description>All Registered Polls for the Flemish Parliament</description>
-    <pubDate>Fri, 18 Sep 2026 22:45:04 +0200</pubDate>
+    <pubDate>Sat, 28 Nov 2026 11:32:40 +0100</pubDate>
+    <item>
+      <title>Opinion Poll by iVOX for Het Laatste Nieuws and VTM, 26 November 2026 – Seat Projections for the Parties</title>
+      <link>https://filipvanlaenen.github.io/flemish_polls/2026-11-26-iVOX.html#seats</link>
+      <description>&lt;ul&gt;&lt;li&gt;Vlaams Belang: 35–42 seats&lt;/li&gt;&lt;li&gt;Groen: 2–9 seats&lt;/li&gt;&lt;li&gt;Vooruit: 13–20 seats&lt;/li&gt;&lt;li&gt;Anders: 2–8 seats&lt;/li&gt;&lt;li&gt;Partij van de Arbeid van België: 10–17 seats&lt;/li&gt;&lt;li&gt;Christen-Democratisch en Vlaams: 12–18 seats&lt;/li&gt;&lt;li&gt;Nieuw-Vlaamse Alliantie: 25–33 seats&lt;/li&gt;&lt;/ul&gt;</description>
+      <enclosure url="https://filipvanlaenen.github.io/flemish_polls/2026-11-26-iVOX-seats.png"
+        length="222605"
+        type="image/png"/>
+      <pubDate>Sat, 28 Nov 2026 11:32:40 +0100</pubDate>
+      <dc:date>2026-11-28T11:32:40.688619+01:00</dc:date>
+    </item>
+    <item>
+      <title>Opinion Poll by iVOX for Het Laatste Nieuws and VTM, 26 November 2026 – Seat Projections for a Selection of Coalitions</title>
+      <link>https://filipvanlaenen.github.io/flemish_polls/2026-11-26-iVOX.html#coalitions</link>
+      <description>TBD</description>
+      <enclosure url="https://filipvanlaenen.github.io/flemish_polls/2026-11-26-iVOX-coalitions-seats.png"
+        length="577507"
+        type="image/png"/>
+      <pubDate>Sat, 28 Nov 2026 11:32:40 +0100</pubDate>
+      <dc:date>2026-11-28T11:32:40.688619+01:00</dc:date>
+    </item>
+    <item>
+      <title>Opinion Poll by iVOX for Het Laatste Nieuws and VTM, 26 November 2026 – Voting Intentions</title>
+      <link>https://filipvanlaenen.github.io/flemish_polls/2026-11-26-iVOX.html</link>
+      <description>&lt;ul&gt;&lt;li&gt;Vlaams Belang: 25.8–31.4%&lt;/li&gt;&lt;li&gt;Groen: 4.5–7.4%&lt;/li&gt;&lt;li&gt;Vooruit: 11.2–15.5%&lt;/li&gt;&lt;li&gt;Anders: 4.6–7.5%&lt;/li&gt;&lt;li&gt;Partij van de Arbeid van België: 9.1–13.0%&lt;/li&gt;&lt;li&gt;Christen-Democratisch en Vlaams: 10.5–14.6%&lt;/li&gt;&lt;li&gt;Nieuw-Vlaamse Alliantie: 19.4–24.6%&lt;/li&gt;&lt;/ul&gt;</description>
+      <enclosure url="https://filipvanlaenen.github.io/flemish_polls/2026-11-26-iVOX.png"
+        length="240217"
+        type="image/png"/>
+      <pubDate>Sat, 28 Nov 2026 11:32:40 +0100</pubDate>
+      <dc:date>2026-11-28T11:32:40.688619+01:00</dc:date>
+    </item>
     <item>
       <title>Opinion Poll by Ipsos for Het Laatste Nieuws, Le Soir, RTL TVi and VTM, 8–15 September 2026 – Seat Projections for the Parties</title>
       <link>https://filipvanlaenen.github.io/flemish_polls/2026-09-15-Ipsos.html#seats</link>
@@ -159,6 +189,6 @@
       <pubDate>Tue, 20 Jan 2026 21:51:13 +0100</pubDate>
       <dc:date>2026-01-20T21:51:13.224119+01:00</dc:date>
     </item>
-    <dc:date>2026-09-18T22:45:04.939274+02:00</dc:date>
+    <dc:date>2026-11-28T11:32:40.688619+01:00</dc:date>
   </channel>
 </rss>
