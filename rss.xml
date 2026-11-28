@@ -8,7 +8,7 @@
     <title>All Registered Polls for the Flemish Parliament</title>
     <link>https://filipvanlaenen.github.io/flemish_polls</link>
     <description>All Registered Polls for the Flemish Parliament</description>
-    <pubDate>Sat, 28 Nov 2026 11:32:40 +0100</pubDate>
+    <pubDate>Sat, 28 Nov 2026 11:47:46 +0100</pubDate>
     <item>
       <title>Opinion Poll by iVOX for Het Laatste Nieuws and VTM, 26 November 2026 – Seat Projections for the Parties</title>
       <link>https://filipvanlaenen.github.io/flemish_polls/2026-11-26-iVOX.html#seats</link>
@@ -16,18 +16,18 @@
       <enclosure url="https://filipvanlaenen.github.io/flemish_polls/2026-11-26-iVOX-seats.png"
         length="222605"
         type="image/png"/>
-      <pubDate>Sat, 28 Nov 2026 11:32:40 +0100</pubDate>
-      <dc:date>2026-11-28T11:32:40.688619+01:00</dc:date>
+      <pubDate>Sat, 28 Nov 2026 11:47:46 +0100</pubDate>
+      <dc:date>2026-11-28T11:47:46.403219+01:00</dc:date>
     </item>
     <item>
       <title>Opinion Poll by iVOX for Het Laatste Nieuws and VTM, 26 November 2026 – Seat Projections for a Selection of Coalitions</title>
       <link>https://filipvanlaenen.github.io/flemish_polls/2026-11-26-iVOX.html#coalitions</link>
       <description>TBD</description>
       <enclosure url="https://filipvanlaenen.github.io/flemish_polls/2026-11-26-iVOX-coalitions-seats.png"
-        length="577507"
+        length="578128"
         type="image/png"/>
-      <pubDate>Sat, 28 Nov 2026 11:32:40 +0100</pubDate>
-      <dc:date>2026-11-28T11:32:40.688619+01:00</dc:date>
+      <pubDate>Sat, 28 Nov 2026 11:47:46 +0100</pubDate>
+      <dc:date>2026-11-28T11:47:46.403219+01:00</dc:date>
     </item>
     <item>
       <title>Opinion Poll by iVOX for Het Laatste Nieuws and VTM, 26 November 2026 – Voting Intentions</title>
@@ -36,8 +36,8 @@
       <enclosure url="https://filipvanlaenen.github.io/flemish_polls/2026-11-26-iVOX.png"
         length="240217"
         type="image/png"/>
-      <pubDate>Sat, 28 Nov 2026 11:32:40 +0100</pubDate>
-      <dc:date>2026-11-28T11:32:40.688619+01:00</dc:date>
+      <pubDate>Sat, 28 Nov 2026 11:47:46 +0100</pubDate>
+      <dc:date>2026-11-28T11:47:46.403219+01:00</dc:date>
     </item>
     <item>
       <title>Opinion Poll by Ipsos for Het Laatste Nieuws, Le Soir, RTL TVi and VTM, 8–15 September 2026 – Seat Projections for the Parties</title>
@@ -189,6 +189,6 @@
       <pubDate>Tue, 20 Jan 2026 21:51:13 +0100</pubDate>
       <dc:date>2026-01-20T21:51:13.224119+01:00</dc:date>
     </item>
-    <dc:date>2026-11-28T11:32:40.688619+01:00</dc:date>
+    <dc:date>2026-11-28T11:47:46.403219+01:00</dc:date>
   </channel>
 </rss>
