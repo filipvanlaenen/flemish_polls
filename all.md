@@ -5,6 +5,8 @@ The table below lists all polls registered and analyzed so far.
 | Period     | Polling firm/Commissioner(s) | N-VA | VB | VOORUIT | CD&V | ANDERS | PVDA | GROEN | TFA |
 |:----------:|:----------------------------:|:--:|:--:|:--:|:--:|:--:|:--:|:--:|:--:|
 | 9 June 2024 | General Election | 23.9% <br> 31 | 22.7% <br> 31 | 13.8% <br> 18 | 13.0% <br> 16 | 8.3% <br> 9 | 8.3% <br> 9 | 7.3% <br> 9 | 0.3% <br> 1 |
+| [12–16 December 2026](2026-12-16-Ipsos.html) | Ipsos <br> Het Laatste Nieuws, Le Soir, RTL TVi and VTM | 20–25% <br> 26–33 | 27–33% <br> 36–45 | 14–19% <br> 18–25 | 11–15% <br> 12–19 | 3–5% <br> 0–2 | 5–9% <br> 4–10 | 5–8% <br> 4–11 | N/A <br> N/A |
+| [7–12 December 2026](2026-12-12-Ipsos.html) | Ipsos <br> Het Laatste Nieuws, Le Soir, RTL TVi and VTM | N/A <br> N/A | N/A <br> N/A | N/A <br> N/A | N/A <br> N/A | N/A <br> N/A | N/A <br> N/A | N/A <br> N/A | N/A <br> N/A |
 | [26 November 2026](2026-11-26-iVOX.html) | iVOX <br> Het Laatste Nieuws and VTM | 19–25% <br> 25–33 | 26–31% <br> 35–42 | 11–15% <br> 13–20 | 11–15% <br> 12–18 | 5–8% <br> 2–8 | 9–13% <br> 10–17 | 5–7% <br> 2–9 | N/A <br> N/A |
 | [8–15 September 2026](2026-09-15-Ipsos.html) | Ipsos <br> Het Laatste Nieuws, Le Soir, RTL TVi and VTM | 20–26% <br> 27–34 | 25–31% <br> 33–41 | 11–15% <br> 11–19 | 11–16% <br> 13–19 | 5–8% <br> 2–8 | 8–12% <br> 10–15 | 5–8% <br> 4–10 | N/A <br> N/A |
 | [1–9 June 2026](2026-06-09-Ipsos.html) | Ipsos <br> Het Laatste Nieuws, Le Soir, RTL TVi and VTM | 20–25% <br> 25–34 | 24–29% <br> 31–39 | 11–15% <br> 12–19 | 11–15% <br> 12–18 | 5–9% <br> 3–11 | 8–12% <br> 10–15 | 6–9% <br> 5–11 | 0–1% <br> 0–2 |
